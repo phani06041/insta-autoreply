@@ -1,21 +1,17 @@
 # Insta / Facebook comment auto-reply (free, GitHub Actions)
 
-## Setup
-1. Instagram → Creator/Business account, linked to a Facebook Page.
-2. developers.facebook.com → create a Business app → add Instagram Graph API.
-3. Graph API Explorer → generate a token with: instagram_basic, instagram_manage_comments,
-   pages_show_list, pages_read_engagement, pages_manage_engagement.
-   Exchange it for a long-lived token, then get your Page token from /me/accounts.
-4. Get your IG user ID: GET /{page-id}?fields=instagram_business_account
-5. New **private** GitHub repo → push these files.
-6. Repo Settings → Secrets → Actions → add `META_TOKEN` and `IG_USER_ID`.
-7. Actions tab → "Auto-reply to comments" → Run workflow with dry_run=true. Check the log.
-8. If it looks right, it'll run by itself every 15 min.
+## Setup (Instagram Login, no Facebook Page needed)
+1. Instagram account must be Professional (Creator/Business).
+2. developers.facebook.com → My Apps → Create App → Business type.
+3. Add product "Instagram" → "API setup with Instagram login".
+4. Under "Generate access tokens" → Add account → log in with Instagram → Generate token → copy it.
+   (Needs instagram_business_basic + instagram_business_manage_comments, which are on by default there.)
+5. GitHub repo → Settings → Secrets and variables → Actions → New secret: `META_TOKEN` = that token.
+6. Actions → "Auto-reply to comments" → Run workflow with dry_run=true → check the log.
+
+Token lasts ~60 days; generate a new one and update the secret when it expires.
+Note: this mode covers Instagram only (facebook_post_ids is ignored).
 
 ## Tweak
-- `config.json`: number of recent reels to watch, keyword replies, default replies, skip words.
-- `facebook_post_ids`: add FB post IDs to cover Facebook too.
-- Token expires about every 60 days, so refresh it and update the secret.
-
-## Tip
-To avoid replying to a flood of old comments on the first live run, do one dry run first.
+- `config.json` → `puzzle_reels`: reel link + correct answers + correct/wrong reply lists.
+- `rules` / `default_replies`: replies for normal comments.

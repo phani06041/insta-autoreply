@@ -1,11 +1,11 @@
 """Auto-reply to comments on Instagram reels / Facebook posts via Meta Graph API.
 Runs once per invocation (GitHub Actions calls it on a schedule).
-Env: META_TOKEN (long-lived Page token), IG_USER_ID. Stdlib only."""
+Env: META_TOKEN (Instagram token from the Meta app's "Generate token" button). Stdlib only."""
 import json, os, random, re, sys, urllib.parse, urllib.request
 
-API = "https://graph.facebook.com/v21.0"
+API = "https://graph.instagram.com/v21.0"  # Instagram API with Instagram Login (no FB Page needed)
 TOKEN = os.environ["META_TOKEN"]
-IG_USER_ID = os.environ.get("IG_USER_ID", "")
+IG_USER_ID = os.environ.get("IG_USER_ID") or "me"
 DRY_RUN = os.environ.get("DRY_RUN", "false").lower() == "true"
 
 
