@@ -1,0 +1,154 @@
+{
+  "reel_links": [
+    "https://www.instagram.com/reel/PASTE_YOUR_REEL_CODE/"
+  ],
+  "watch_latest_reels": 0,
+  "extra_media_ids": [],
+  "facebook_post_ids": [],
+  "max_replies_per_run": 20,
+  "default_replies": [
+    "Thanks for watching! 🙌",
+    "Glad you enjoyed it! ❤️",
+    "Thank you! More tiny tales coming soon ✨",
+    "Appreciate you! 🙏",
+    "Thanks for the comment! 😊"
+  ],
+  "skip_words": [
+    "http",
+    "www.",
+    "dm me",
+    "promo",
+    "follow back"
+  ],
+  "rules": [
+    {
+      "name": "asking for link",
+      "if_comment_has": [
+        "link",
+        "where can i",
+        "how to get",
+        "url"
+      ],
+      "reply_with": [
+        "Link is in the bio 🔗",
+        "Check the bio for the link! 🔗",
+        "It's in my bio 😊"
+      ]
+    },
+    {
+      "name": "wants next part",
+      "if_comment_has": [
+        "part 2",
+        "next part",
+        "continue",
+        "part two",
+        "more please"
+      ],
+      "reply_with": [
+        "Part 2 is coming soon 👀 Follow so you don't miss it!",
+        "Next part dropping soon 🔥",
+        "Working on it! Stay tuned ✨"
+      ]
+    },
+    {
+      "name": "praise",
+      "if_comment_has": [
+        "nice",
+        "awesome",
+        "love",
+        "amazing",
+        "great",
+        "super",
+        "beautiful",
+        "🔥",
+        "❤️",
+        "😍"
+      ],
+      "reply_with": [
+        "Thank you so much! ❤️",
+        "Glad you loved it! 🙌",
+        "That means a lot 🙏"
+      ]
+    },
+    {
+      "name": "scared / horror reaction",
+      "if_comment_has": [
+        "scary",
+        "creepy",
+        "goosebumps",
+        "scared",
+        "😱"
+      ],
+      "reply_with": [
+        "That was the plan 😈",
+        "Sleep well tonight 👀",
+        "Wait till you see the next one 😱"
+      ]
+    },
+    {
+      "name": "question",
+      "if_comment_has": [
+        "?",
+        "how",
+        "why",
+        "what",
+        "which"
+      ],
+      "reply_with": [
+        "Great question! I'll cover it in a future short 👀",
+        "Good one! Stay tuned for the answer 😄"
+      ]
+    }
+  ],
+  "puzzle_reels": [
+    {
+      "link": "https://www.instagram.com/reel/DhFngzdyAEL/",
+      "correct_answers": [
+        "10f",
+        "f10"
+      ],
+      "correct_replies": [
+        "Wow! You got it right! Spot on! Keep following for more exciting puzzles! ❤️",
+        "Absolutely nailed it! 🔥 Don't forget to follow for your next brain challenge!",
+        "Bingo! 🎯 That's the correct answer! More fun puzzles coming your way. Stay tuned!",
+        "Superb! Your brain is working at lightning speed! ⚡ Follow for more!",
+        "That's right! 👏 Stay connected for more mind-bending challenges!",
+        "Perfect guess! Wait for the next puzzle and keep following! 🧩",
+        "You cracked it! 🔓 More interesting puzzles await you. Hit that follow button!",
+        "100% correct! 💯 Keep following us and keep challenging yourself!",
+        "Sharp mind! 🧠 You got this one! Ready for the next? Follow us!",
+        "Exactly! You're absolutely right! ❤️ More tricky puzzles on the way!",
+        "Yesss! That's the one! Keep supporting us and follow for more!",
+        "Haha, you figured it out! 😍 Don't miss our upcoming puzzles!",
+        "Nailed it, champ! 🏆 Follow us for your daily dose of puzzles!",
+        "Correct answer! You're too good at this! 😎 Stay tuned!",
+        "Right on target! 🎯 There's more fun waiting for you. Keep following!",
+        "Amazing! You solved it! Let's see you crack the next one too!",
+        "Absolutely bang on! 🔥 Follow along for more brain teasers!",
+        "Great job! ❤️ More puzzles, more fun. Don't forget to follow!",
+        "Spot on! 🎯 Follow for more!",
+        "Bang on! 🔥 Stay tuned for more!",
+        "Bingo! 🧩 More puzzles coming!",
+        "Nailed it! 💯 Keep following!",
+        "Absolutely correct! ❤️ Follow for the next one!",
+        "You cracked it! 🔓 Stay connected!",
+        "Brilliant answer! 👏 More challenges await!",
+        "Bang on! 🎯 Keep following for more exciting puzzles!",
+        "You nailed it! 🧠❤️ Stay tuned for your next challenge!",
+        "Absolutely right! 💯 Don't miss out on more fun brain teasers. Follow us!"
+      ],
+      "wrong_replies": [
+        "Ooh, close but not quite! 🤔 Try again!",
+        "Not this time! 😅 Give it another shot!",
+        "Hmm, that's not it! 🧩 Look closely and try again!",
+        "Nice try! ❌ But that's not the answer. One more go?",
+        "So close! 👀 Try again, you've got this!",
+        "Not quite right! 🤓 Take another look and keep following for more puzzles!",
+        "Oops, wrong answer! 😄 Try again and follow for more brain teasers!",
+        "Good effort! 💪 But that's not it. Try once more!",
+        "Almost! 🔍 Look carefully and try again!",
+        "That's not the one! 🎯 Keep trying and keep following!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+name: Auto-reply to comments
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 min (GitHub may delay runs a little)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (log replies, don't post)"
+        default: "true"
+
+permissions:
+  contents: write   # to save replied.json back to the repo
+
+concurrency:
+  group: autoreply
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run auto-reply
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python autoreply.py
+      - name: Save replied log
+        run: |
+          git config user.name "autoreply-bot"
+          git config user.email "autoreply-bot@users.noreply.github.com"
+          git add replied.json
+          git diff --cached --quiet || git commit -m "Update replied log [skip ci]"
+          git push
